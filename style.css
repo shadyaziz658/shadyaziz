@@ -1,0 +1,296 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    
+    
+}
+.clrer{
+    clear: both;
+}
+
+#header{
+    background-image: url(headerbg.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.nav-bar{
+background-color: black;
+padding-top: 15px;
+}
+.conttttinire{
+    width: 90%;
+    margin: 0 auto;
+    padding: 15px 0;
+
+    
+}
+.log0-h1{
+    float: left;
+}
+.min-nav{
+    float: right;
+}
+
+.nav-bar .log0-h1 a{
+    color: white;
+    font-size: 25px;
+    text-decoration: none;
+   
+}
+
+.min-nav ul li{
+    display: inline;
+} 
+.min-nav ul li a{
+    color: white;
+    font-size: 20px;
+    padding: 10px 20px;
+    text-decoration: none;
+     
+}
+.min-nav ul li a:hover{
+    color: red;
+}
+.HOME{
+text-align: center;
+margin-top: 100px;
+}
+.HOME h1{
+    font-size: 80px;
+    color: white;
+    letter-spacing: 3px;
+    padding-top: 50px;
+}
+.HOME hr{
+    width: 45%;
+    border: 1px solid aqua;
+    margin: 20px auto; 
+}
+.HOME p{
+    font-size: 18px;
+    color: white;
+    padding-bottom: 40px;
+    letter-spacing: 1px;
+}
+
+.HOME a{
+     text-decoration: none;
+    color: white;
+    border: solid 1px white;
+    padding: 15px 60px;
+    border-radius: 4px;
+    font-size: 18px;
+    text-transform: capitalize;
+}
+
+
+.lolo{
+    text-align: center;
+    padding: 50px 0px;
+    #f6f9f9
+}
+.lolo h2{
+    font-size: 36px;
+    letter-spacing: 2px;
+    
+}
+.lolo p{
+    font-size: 20px;
+    color: #adaeae;
+    padding: 3px;
+}
+#ICIONS{
+    padding: 40px 0;
+}
+#ICIONS .row{
+    width: 90%;
+    margin: auto;
+}
+.row .icon{
+    padding: 22px;
+    text-align: center;
+    float: left;
+    width: 30%;
+   margin: 15px;
+   background-color:rgb(251, 245, 245);
+   
+}
+.icon img{
+    padding: 22px;
+    font-size: 36px;
+    width: 130px;
+    height: 130px;
+    
+}
+.icon h3{
+    text-transform: capitalize;
+    letter-spacing: 1px;
+font-size: 20px;
+}
+.icon p{
+    color: #adaeae;
+    line-height: 1;
+    font-size:14px;
+    padding-top: 10px;
+}
+#imgss{
+    padding:50px 0 ;
+}
+.container{
+    width: 80%;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+.in{
+    text-align: center;
+    text-transform: capitalize;
+   padding-bottom:30px ;
+}
+.in h2{
+    font-size: 25px;
+    letter-spacing: 1px;
+    font-weight: bold;
+    
+
+}
+.in p{
+    font-size: 18px;
+    color: #828282;
+    margin-bottom: 25px;
+    margin-top: 7px;
+}
+.rowv{
+    width: 100%;
+}
+.items{
+    float: left;
+    margin: 1%;
+    width: 31%;
+}
+.items img{
+   width: 100%;
+}
+
+
+.contactats {
+
+    background-image: url(contactbg.png);
+    background-repeat: no-repeat;
+    height: 100vh;
+    background-position: center;
+    background-size: cover;
+}
+ 
+   
+  
+
+.cons{
+   
+  background: 
+    linear-gradient(rgba(0, 10, 30, 0.7), rgba(0, 0, 0, 0.9)),
+    url(contactbg.png) ;
+    background-repeat: no-repeat;
+    height: 100vh;
+    background-position: center;
+    background-size: cover;
+}
+
+.cont{
+text-align: center;
+color: white;
+text-transform: capitalize;
+padding: 50px 0;
+}
+.tex h1{
+font-size: 30px;
+margin-top: 55px;
+}
+.tex p{
+    font-size: 20px;
+    margin-top: 15px;
+    color:#adaeae ;
+    letter-spacing: 2px;
+}
+
+
+
+
+
+
+textarea{
+    width: 550px;
+    height: 190px; 
+    background-color: transparent;
+   border: 2px solid white;
+    margin-top: 20px;
+    color:white;
+    margin-bottom: 10px;
+    resize: none;
+    
+}
+::placeholder{
+    padding: 20px;
+    color:white;
+}
+
+.lol{
+    
+     width: 550px;
+     height: 55px;
+     background-color: transparent;
+     border: 2px solid white;
+    margin: 3px 0;
+    
+}
+.formll button {
+  position: relative;
+  padding: 10px 50px;
+  font-size: 16px;
+  color: #fff;
+  background-color: transparent;
+  border: 2px red solid;
+  border-radius: 5px;
+ 
+  float: right;
+}
+
+
+.lolo{
+    color: white;
+    padding:  10px;
+    font-size: 20px;
+    ;
+    
+}
+.footer{
+    
+    background-color:white ;
+    
+}
+.contttainer{
+     width: 75%;
+    margin: 0 auto;
+    padding: 10px 0;
+}
+.socil{
+    float: right;
+   
+height: 30px;
+   
+}
+.socil i {
+    color: royalblue;
+    padding: 0px 30px;
+    
+   
+}
+
+.coby{
+    float: left;
+    color: #adaeae;
+}
